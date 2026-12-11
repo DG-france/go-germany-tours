@@ -51,6 +51,7 @@ Google Ads landing-page site for one GoTour brand. Server-rendered Laravel 12 (P
 
 ## Deploying
 Live site (Hostinger) is updated with `GGT_SSH_PASSWORD=... bash scripts/deploy.sh "message"` (see docs/reference/DEPLOYMENT.md). After any local change, deploy it.
+GitHub: https://github.com/DG-france/go-germany-tours (public; remote `origin`). Push every update there. `deploy.sh` points the server at the same repo before pulling. `old-xfranzce` is the previous repo: do not push to it.
 
 ## Conventions
 - Logo: `<x-logo-mark>` (premium compass: double ring follows text colour, faceted red north / gold south needle; two-line "Go Germany" + tracked gold-ruled "TOURS" wordmark) + wordmark in the header/footer when no logo is uploaded in Site settings; files in `public/images/logo/` (svg + png, light and white versions) and the favicon is inline in `layouts/app.blade.php`.
